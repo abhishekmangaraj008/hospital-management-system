@@ -25,7 +25,6 @@ A full-stack hospital management system built using React, Spring Boot, MySQL, a
 - CSS
 
 ## Requirements
-html
 - Java 17+
 - Maven
 - MySQL 8+
